@@ -1,0 +1,4 @@
+interface:
+  display_name: "Librosm"
+  short_description: "Posicionamiento y mensajes de marca"
+  default_prompt: "Usá $librosm. Revisá mi propuesta de valor, comparala con las alternativas del cliente y redactá un mensaje respaldado por evidencia."
